@@ -12,9 +12,13 @@ They have a [vacant lot list](http://www.kchomesteading.org/vacant-lots.html) do
 ## % of out-of-state property owners
 ## Liquor Licenses
 ## Building/teardown permits (Steve Lebofsky)
+
 ## Business licenses
 ### data.kcmo.gov
 [Business License Holders](https://data.kcmo.org/Business/Business-License-Holders/pnm4-68wg) has 21,407 rows.  "Valid License For" years are 2015, 2014, and 2013.
+
+* Some addresses are PO Boxes
+
 ## Traffic count
 ## Public transit routes
 ## Zoning changes/requests
