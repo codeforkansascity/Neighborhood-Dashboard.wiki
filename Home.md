@@ -1,3 +1,12 @@
+# HackKC 2015 Notes
+
+White Boards
+
+* [White Board 1](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-1.jpg)
+* [White Board 2](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-2.jpg)
+* [White Board 3](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-3.jpg)
+* [White Board 4](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-4.jpg)
+
 
 Some information suggested by Jeff Williams from a Vacant Properties Conference.  
 
