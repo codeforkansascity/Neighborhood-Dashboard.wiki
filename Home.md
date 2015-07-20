@@ -1,16 +1,25 @@
-# HackKC 2015 Notes
+Welcome to the KCNeighborhoodStat app project! We're working  to help neighborhoods help themselves by giving them easy access to useful civic open data.
+We're ultimately hoping to develop an app that- by providing easier access to civic open data- lets neighborhood
+organization and neighbors:
 
-White Boards
+*  Better understand their neighborhood through data
+What is my neighborhood- what are its boundaries? How many people live there? How much crime happens here?
+*  More easily track development and others projects in their neighborhoods
+Is a new business opening  down the street? Is a building being torn down?
+*  Make better decisions as a community
+Do we have a lot of senior citizens that need help with minor home repair?
+*  Become more effective advocates for their community
+We need more police patrols and codes inspections- here's the data
 
-* [White Board 1](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-1.jpg)
-* [White Board 2](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-2.jpg)
-* [White Board 3](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-3.jpg)
-* [White Board 4](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/hackkc-2015-board-4.jpg)
+# Civic data:the opportunity
 
+These days,we're seeing a greater availability of civic open data in cities
+across the country- Kansas City included! Researchers,business owners, and everyday residents can now search,download,and interact  with thousands of datasets about their cities-everything from the city budget to traffic counts and crime reports.
 
-Some information suggested by Jeff Williams from a Vacant Properties Conference.  
+We believe this trend towards more open data is especially good news for
+the neighborhoods that make up the fabric of the city.Rich,up-to-date information about crime, development, and demographics is what neighborhoods need to make better decisions and to advocate for themselves more effectively with government agencies and other
+organizations.
 
-* Papers presented at [Reclaiming Vacant Properties Conference on Tuesday, May 19, 2015](http://www.communityprogress.net/session-topics--descriptions--and-presentations-pages-484.php)
-* A older paper but has great guidance, suggestions, and questions we should ask ourselves in regards to this project [Knowing Your Neighborhood
-Tackling Vacant Properties by
-Improving Access to Data](https://github.com/codeforkansascity/Neighborhood-Dashboard/blob/master/artifacts/Tackling_Vacant_Properties_by_Improving_Access_to_Data.pdf) 
+In short, civic open data can help neighborhoods help themselves. When
+this happens, neighborhoods become a better place to live and residents and families can thrive.
+
